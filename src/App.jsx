@@ -19,7 +19,7 @@ const projects = [
     category: 'HTML / CSS / JavaScript',
     description:
       'A responsive calculator built using HTML, CSS, and JavaScript. It performs basic arithmetic operations.',
-    link: 'https://github.com/sourav696m/CALCULATOR.git'
+    link: 'https://sourav696m.github.io/CALCULATOR/'
   },
   {
     number: '02',
