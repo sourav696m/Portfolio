@@ -52,7 +52,7 @@ const projects = [
     description:
       'A responsive portfolio website showcasing my skills and projects.',
     link: 'https://github.com/sourav696m/Portfolio.git'
-  }
+  },
   {
     number: '06',
     title: 'VELORA',
@@ -60,7 +60,8 @@ const projects = [
     description:
       'A premium fashion accessories e-commerce platform featuring product management, shopping cart, wishlist, checkout and a PostgreSQL-backed backend.',
     link: 'https://github.com/sourav696m/VELORA'
-  },];
+  }
+];
 
 const skillCategories = [
   {
@@ -227,7 +228,7 @@ function App() {
             aria-label="Toggle navigation"
             aria-expanded={menuOpen}
           >
-            {menuOpen ? 'âœ•' : 'â˜°'}
+            {menuOpen ? 'Ã¢Å“â€¢' : 'Ã¢ËœÂ°'}
           </button>
 
           <ul className={`nav-links ${menuOpen ? 'active' : ''}`}>
@@ -238,7 +239,7 @@ function App() {
             <li><a href="#contact" onClick={closeMenu}>Contact</a></li>
           </ul>
 
-          <a href="#contact" className="nav-cta">Let's Talk â†—</a>
+          <a href="#contact" className="nav-cta">Let's Talk Ã¢â€ â€”</a>
         </nav>
       </header>
 
@@ -272,7 +273,7 @@ function App() {
 
             <div className="hero-actions">
               <a href="#projects" className="primary-btn">
-                Explore My Work <span>â†—</span>
+                Explore My Work <span>Ã¢â€ â€”</span>
               </a>
 
               <a
@@ -280,7 +281,7 @@ function App() {
                 className="secondary-btn"
                 download
               >
-                Download CV â†“
+                Download CV Ã¢â€ â€œ
               </a>
             </div>
 
@@ -290,11 +291,11 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                GitHub â†—
+                GitHub Ã¢â€ â€”
               </a>
               <span></span>
               <a href="mailto:souravkum78yfr@gmail.com">
-                Email â†—
+                Email Ã¢â€ â€”
               </a>
             </div>
           </div>
@@ -310,7 +311,7 @@ function App() {
             </div>
 
             <div className="floating-card card-top">
-              <span className="floating-icon">âœ³</span>
+              <span className="floating-icon">Ã¢Å“Â³</span>
               <div>
                 <strong>Creative Mind</strong>
                 <small>Always learning</small>
@@ -362,7 +363,7 @@ function App() {
                 download
                 className="text-link"
               >
-                Download my resume <span>â†—</span>
+                Download my resume <span>Ã¢â€ â€”</span>
               </a>
             </div>
 
@@ -378,7 +379,7 @@ function App() {
               </div>
 
               <div className="stat-card">
-                <span className="stat-number">âˆž</span>
+                <span className="stat-number">Ã¢Ë†Å¾</span>
                 <p>Ideas to build</p>
               </div>
             </div>
@@ -404,7 +405,7 @@ function App() {
                     <span className="skill-category-number">
                       0{index + 1}
                     </span>
-                    <span className="skill-category-icon">âœ³</span>
+                    <span className="skill-category-icon">Ã¢Å“Â³</span>
                   </div>
 
                   <h3>{category.title}</h3>
@@ -459,7 +460,7 @@ function App() {
                   rel="noreferrer"
                   aria-label={`View ${project.title}`}
                 >
-                  â†—
+                  Ã¢â€ â€”
                 </a>
               </article>
             ))}
@@ -494,7 +495,7 @@ function App() {
           style={{ '--delay': `${index * 100}ms` }}
         >
           <div className="certificate-top">
-            <span className="certificate-icon">âœ³</span>
+            <span className="certificate-icon">Ã¢Å“Â³</span>
             <span className="certificate-number">
               0{index + 1}
             </span>
@@ -515,14 +516,14 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              View Certificate â†—
+              View Certificate Ã¢â€ â€”
             </a>
 
             <a
               href={certificateUrl}
               download
             >
-              Download â†“
+              Download Ã¢â€ â€œ
             </a>
           </div>
         </article>
@@ -552,7 +553,7 @@ function App() {
               href="mailto:souravkum78yfr@gmail.com"
               className="primary-btn contact-btn"
             >
-              Get In Touch <span>â†—</span>
+              Get In Touch <span>Ã¢â€ â€”</span>
             </a>
 
             <div className="contact-details">
@@ -565,7 +566,7 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                GitHub â†—
+                GitHub Ã¢â€ â€”
               </a>
 
               <a
@@ -573,7 +574,7 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                WhatsApp â†—
+                WhatsApp Ã¢â€ â€”
               </a>
             </div>
           </div>
@@ -589,11 +590,11 @@ function App() {
         <p>Designed & built with curiosity by Sourav.</p>
 
         <a href="#home" className="back-top">
-          BACK TO TOP â†‘
+          BACK TO TOP Ã¢â€ â€˜
         </a>
 
         <span className="copyright">
-          Â© {new Date().getFullYear()} SOURAV
+          Ã‚Â© {new Date().getFullYear()} SOURAV
         </span>
       </footer>
     </div>
