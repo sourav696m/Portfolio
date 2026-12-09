@@ -228,7 +228,7 @@ function App() {
             aria-label="Toggle navigation"
             aria-expanded={menuOpen}
           >
-            {menuOpen ? '?' : '?'}
+            {menuOpen ? '×' : '☰'}
           </button>
 
           <ul className={`nav-links ${menuOpen ? 'active' : ''}`}>
@@ -239,7 +239,7 @@ function App() {
             <li><a href="#contact" onClick={closeMenu}>Contact</a></li>
           </ul>
 
-          <a href="#contact" className="nav-cta">Let's Talk ?</a>
+          <a href="#contact" className="nav-cta">Let's Talk →</a>
         </nav>
       </header>
 
@@ -273,7 +273,7 @@ function App() {
 
             <div className="hero-actions">
               <a href="#projects" className="primary-btn">
-                Explore My Work <span>?</span>
+                Explore My Work <span>↗</span>
               </a>
 
               <a
@@ -281,7 +281,7 @@ function App() {
                 className="secondary-btn"
                 download
               >
-                Download CV ?
+                Download CV ↓
               </a>
             </div>
 
@@ -291,11 +291,11 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                GitHub ?
+                GitHub ↗
               </a>
               <span></span>
               <a href="mailto:souravkum78yfr@gmail.com">
-                Email ?
+                Email ✉
               </a>
             </div>
           </div>
@@ -311,7 +311,7 @@ function App() {
             </div>
 
             <div className="floating-card card-top">
-              <span className="floating-icon">?</span>
+              <span className="floating-icon">✦</span>
               <div>
                 <strong>Creative Mind</strong>
                 <small>Always learning</small>
@@ -363,7 +363,7 @@ function App() {
                 download
                 className="text-link"
               >
-                Download my resume <span>?</span>
+                Download my resume <span>↓</span>
               </a>
             </div>
 
@@ -379,7 +379,7 @@ function App() {
               </div>
 
               <div className="stat-card">
-                <span className="stat-number">?</span>
+                <span className="stat-number">∞</span>
                 <p>Ideas to build</p>
               </div>
             </div>
@@ -405,7 +405,7 @@ function App() {
                     <span className="skill-category-number">
                       0{index + 1}
                     </span>
-                    <span className="skill-category-icon">?</span>
+                    <span className="skill-category-icon">✳</span>
                   </div>
 
                   <h3>{category.title}</h3>
@@ -460,7 +460,7 @@ function App() {
                   rel="noreferrer"
                   aria-label={`View ${project.title}`}
                 >
-                  ?
+                  ↗
                 </a>
               </article>
             ))}
@@ -495,7 +495,7 @@ function App() {
           style={{ '--delay': `${index * 100}ms` }}
         >
           <div className="certificate-top">
-            <span className="certificate-icon">?</span>
+            <span className="certificate-icon">✧</span>
             <span className="certificate-number">
               0{index + 1}
             </span>
@@ -516,7 +516,7 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              View Certificate ?
+              View Certificate ↗
             </a>
 
             <a
@@ -553,7 +553,7 @@ function App() {
               href="mailto:souravkum78yfr@gmail.com"
               className="primary-btn contact-btn"
             >
-              Get In Touch <span>?</span>
+              Get In Touch <span>↗</span>
             </a>
 
             <div className="contact-details">
@@ -566,7 +566,7 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                GitHub ?
+                GitHub ↗
               </a>
 
               <a
@@ -574,7 +574,7 @@ function App() {
                 target="_blank"
                 rel="noreferrer"
               >
-                WhatsApp ?
+                WhatsApp ↗
               </a>
             </div>
           </div>
@@ -590,11 +590,11 @@ function App() {
         <p>Designed & built with curiosity by Sourav.</p>
 
         <a href="#home" className="back-top">
-          BACK TO TOP ?
+          BACK TO TOP ↑
         </a>
 
         <span className="copyright">
-          ? {new Date().getFullYear()} SOURAV
+          © {new Date().getFullYear()} SOURAV
         </span>
       </footer>
     </div>
